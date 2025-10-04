@@ -1,0 +1,6 @@
+@Mentori.Api_HostAddress = http://localhost:5084
+
+GET {{Mentori.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
